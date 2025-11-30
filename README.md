@@ -15,32 +15,26 @@ A lightweight, browser‑based teleprompter built with **Vite + React**. Upload 
 
 ## Installation
 ```bash
-# Clone the repository (or copy the project folder)
-git clone <repo‑url> teleprompter-app
-cd teleprompter-app
-
-# Install dependencies
+git clone https://github.com/chrisbrogan/teleprompter.git
+cd teleprompter
 npm install
 ```
 
 ## Development
-Start the development server:
 ```bash
 npm run dev
 ```
 Open <http://localhost:5173> in your browser.
 
 ## Build for Production
-Create an optimized static bundle:
 ```bash
 npm run build
 ```
-The output is placed in the `dist/` folder. You can serve it with any static file server, e.g.:
+The output is placed in `dist/`. Serve it with any static server, e.g.:
 ```bash
 npm install -g serve
 serve -s dist
 ```
-Or deploy the `dist/` directory to GitHub Pages, Netlify, Vercel, etc.
 
 ## Usage
 1. Open the app in a browser.
